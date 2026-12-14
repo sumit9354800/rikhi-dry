@@ -1,0 +1,146 @@
+{
+  "_README": "✏️ EDIT THIS FILE to change products and prices. Price: a number (e.g. 299) for each option, or null to show 'Price on request'. Image: path WITHOUT the size ending; the site loads <image>-480.webp and <image>-800.webp from /public. 'options' are the sizes the customer can pick (leave [] for trays/sets that have no size).",
+
+  "currency": "₹",
+
+  "groups": [
+    { "id": "dry-fruits", "name": { "en": "Dry Fruits", "hi": "ड्राई फ्रूट्स", "pa": "ਡਰਾਈ ਫਰੂਟ" } },
+    { "id": "gift-trays", "name": { "en": "Gift Trays", "hi": "गिफ्ट ट्रे", "pa": "ਗਿਫ਼ਟ ਟ੍ਰੇ" } },
+    { "id": "gift-sets", "name": { "en": "Jar Sets", "hi": "जार सेट", "pa": "ਜਾਰ ਸੈੱਟ" } }
+  ],
+
+  "products": [
+    {
+      "id": "almonds", "group": "dry-fruits",
+      "name": { "en": "Premium Almonds", "hi": "प्रीमियम बादाम", "pa": "ਪ੍ਰੀਮੀਅਮ ਬਦਾਮ" },
+      "local": "Badam", "contains": "",
+      "image": "/images/products/almonds", "alt": "Premium whole almonds in a clear gift jar",
+      "options": ["250g", "500g", "1kg"], "prices": { "250g": null, "500g": null, "1kg": null }
+    },
+    {
+      "id": "cashews", "group": "dry-fruits",
+      "name": { "en": "Premium Cashews", "hi": "प्रीमियम काजू", "pa": "ਪ੍ਰੀਮੀਅਮ ਕਾਜੂ" },
+      "local": "Kaju", "contains": "",
+      "image": "/images/products/cashews", "alt": "Whole cashew nuts in a premium jar",
+      "options": ["250g", "500g", "1kg"], "prices": { "250g": null, "500g": null, "1kg": null }
+    },
+    {
+      "id": "walnut-giri", "group": "dry-fruits",
+      "name": { "en": "Walnut Kernels", "hi": "अखरोट गिरी", "pa": "ਅਖਰੋਟ ਗਿਰੀ" },
+      "local": "Akhrot Giri", "contains": "",
+      "image": "/images/products/walnut-giri", "alt": "Walnut kernels (akhrot giri) in a premium jar",
+      "options": ["250g", "500g", "1kg"], "prices": { "250g": null, "500g": null, "1kg": null }
+    },
+    {
+      "id": "jumbo-pista", "group": "dry-fruits",
+      "name": { "en": "Jumbo Pistachios", "hi": "जंबो पिस्ता", "pa": "ਜੰਬੋ ਪਿਸਤਾ" },
+      "local": "Pista", "contains": "",
+      "image": "/images/products/jumbo-pista", "alt": "Jumbo pistachios in shell in a premium jar",
+      "options": ["250g", "500g", "1kg"], "prices": { "250g": null, "500g": null, "1kg": null }
+    },
+    {
+      "id": "celebrations-pack", "group": "dry-fruits",
+      "name": { "en": "Celebrations Pack: Dried Apricots", "hi": "सेलिब्रेशन पैक: खुबानी", "pa": "ਸੈਲੀਬ੍ਰੇਸ਼ਨ ਪੈਕ: ਖੁਰਮਾਨੀ" },
+      "local": "Khubani", "contains": "",
+      "image": "/images/products/dried-apricots", "alt": "Celebrations pack of dried apricots",
+      "options": ["250g", "500g", "1kg"], "prices": { "250g": null, "500g": null, "1kg": null }
+    },
+    {
+      "id": "chocolate-almonds", "group": "dry-fruits",
+      "name": { "en": "Chocolate Almond Dragées", "hi": "चॉकलेट बादाम", "pa": "ਚਾਕਲੇਟ ਬਦਾਮ" },
+      "local": "Flavoured Badam", "contains": "",
+      "image": "/images/products/chocolate-almond-dragees", "alt": "Colourful chocolate-coated almonds in assorted flavours",
+      "options": ["250g", "500g", "1kg"], "prices": { "250g": null, "500g": null, "1kg": null }
+    },
+
+    {
+      "id": "ornate-golden-tray", "group": "gift-trays",
+      "name": { "en": "Ornate Golden Tray", "hi": "सुनहरी नक्काशीदार ट्रे", "pa": "ਸੁਨਹਿਰੀ ਨੱਕਾਸ਼ੀਦਾਰ ਟ੍ਰੇ" },
+      "local": "Diwali Special", "contains": "Badam · Akhrot · Kishmish · Kaju · Kiwi",
+      "image": "/images/products/ornate-golden-tray", "alt": "Ornate golden tray of almonds, walnuts, raisins, cashews and dried kiwi",
+      "options": [], "prices": { "default": null }
+    },
+    {
+      "id": "golden-tray-mix", "group": "gift-trays",
+      "name": { "en": "Golden Six-Section Tray", "hi": "सुनहरी छह खाने वाली ट्रे", "pa": "ਸੁਨਹਿਰੀ ਛੇ ਖਾਨਿਆਂ ਵਾਲੀ ਟ੍ਰੇ" },
+      "local": "Festive Mix", "contains": "Kaju · Badam · Akhrot · Kishmish · Tutti-frutti · Dragées",
+      "image": "/images/products/golden-tray-mix", "alt": "Golden tray with six sections of mixed dry fruits and tutti-frutti",
+      "options": [], "prices": { "default": null }
+    },
+    {
+      "id": "gold-heart-platter", "group": "gift-trays",
+      "name": { "en": "Golden Heart Platter", "hi": "सुनहरी दिल थाल", "pa": "ਸੁਨਹਿਰੀ ਦਿਲ ਥਾਲ" },
+      "local": "Shagun", "contains": "Kishmish · Akhrot · Kaju · Pink Dragées",
+      "image": "/images/products/gold-heart-platter", "alt": "Golden heart-shaped platter with raisins, walnuts, cashews and pink dragees",
+      "options": [], "prices": { "default": null }
+    },
+    {
+      "id": "golden-round-platter", "group": "gift-trays",
+      "name": { "en": "Golden Leaf Platter", "hi": "सुनहरी पत्ती थाल", "pa": "ਸੁਨਹਿਰੀ ਪੱਤੀ ਥਾਲ" },
+      "local": "Classic Four", "contains": "Kishmish · Akhrot · Badam · Kaju",
+      "image": "/images/products/golden-round-platter", "alt": "Golden round platter with raisins, walnuts, almonds and cashews",
+      "options": [], "prices": { "default": null }
+    },
+    {
+      "id": "silver-four-heart-platter", "group": "gift-trays",
+      "name": { "en": "Silver Four-Heart Platter", "hi": "चाँदी रंग चार-दिल थाल", "pa": "ਚਾਂਦੀ ਰੰਗ ਚਾਰ-ਦਿਲ ਥਾਲ" },
+      "local": "Wedding", "contains": "Kaju · Badam · Cherry · Green Dragées",
+      "image": "/images/products/silver-four-heart-platter", "alt": "Silver four-heart platter with cashews, almonds, cherries and green dragees",
+      "options": [], "prices": { "default": null }
+    },
+    {
+      "id": "silver-round-platter", "group": "gift-trays",
+      "name": { "en": "Silver Round Platter", "hi": "चाँदी रंग गोल थाल", "pa": "ਚਾਂਦੀ ਰੰਗ ਗੋਲ ਥਾਲ" },
+      "local": "Milni", "contains": "Kishmish · Kaju · Green Dragées",
+      "image": "/images/products/silver-round-platter", "alt": "Silver round platter with raisins, cashews and green dragees",
+      "options": [], "prices": { "default": null }
+    },
+    {
+      "id": "silver-four-tray", "group": "gift-trays",
+      "name": { "en": "Silver Square Tray", "hi": "चाँदी रंग चौकोर ट्रे", "pa": "ਚਾਂਦੀ ਰੰਗ ਚੌਰਸ ਟ੍ਰੇ" },
+      "local": "Corporate", "contains": "Kaju · Akhrot · Kishmish · Green Dragées",
+      "image": "/images/products/silver-four-tray", "alt": "Silver square tray with four sections of dry fruits",
+      "options": [], "prices": { "default": null }
+    },
+    {
+      "id": "three-way-tray", "group": "gift-trays",
+      "name": { "en": "Three-Section Tray", "hi": "तीन खाने वाली ट्रे", "pa": "ਤਿੰਨ ਖਾਨਿਆਂ ਵਾਲੀ ਟ੍ਰੇ" },
+      "local": "Mix Tray", "contains": "Kaju · Tutti-frutti · Badam",
+      "image": "/images/products/three-way-tray", "alt": "Three-section tray of cashews, tutti-frutti and almonds",
+      "options": [], "prices": { "default": null }
+    },
+    {
+      "id": "golden-swirl-platter", "group": "gift-trays",
+      "name": { "en": "Golden Swirl Platter", "hi": "सुनहरी स्वर्ल थाल", "pa": "ਸੁਨਹਿਰੀ ਸਵਰਲ ਥਾਲ" },
+      "local": "Fill Your Choice", "contains": "Choose your own dry fruits",
+      "image": "/images/products/golden-platter-empty", "alt": "Golden swirl platter to be filled with your choice of dry fruits",
+      "options": [], "prices": { "default": null }
+    },
+
+    {
+      "id": "jar-set", "group": "gift-sets",
+      "name": { "en": "Royal Jar Gift Set", "hi": "रॉयल जार गिफ्ट सेट", "pa": "ਰੌਇਲ ਜਾਰ ਗਿਫ਼ਟ ਸੈੱਟ" },
+      "local": "4 Jars + Stand", "contains": "Badam · Kaju · Kishmish · Akhrot",
+      "image": "/images/products/jar-set", "alt": "Four glass dry fruit jars with golden lids on a wooden stand",
+      "options": [], "prices": { "default": null }
+    }
+  ],
+
+  "_reviewsNote": "✏️ SAMPLE reviews. Replace with real ones (with permission) and set sample to false.",
+  "reviews": [
+    { "name": "Customer name", "area": "Civil Lines, Ludhiana", "rating": 5, "sample": true, "text": "Replace this with a real customer review about the quality of the dry fruits and the service." },
+    { "name": "Customer name", "area": "Green Park, Ludhiana", "rating": 5, "sample": true, "text": "Replace this with a real review about a Diwali or wedding gift tray order." },
+    { "name": "Customer name", "area": "Ludhiana", "rating": 5, "sample": true, "text": "Replace this with a real review about ordering on WhatsApp and home delivery." }
+  ],
+
+  "gallery": [
+    { "image": "/images/products/store", "alt": "Inside Rikhi Dry Fruits store in Civil Lines, Ludhiana" },
+    { "image": "/images/products/golden-tray-mix", "alt": "Golden six-section dry fruit tray" },
+    { "image": "/images/products/silver-four-heart-platter", "alt": "Silver four-heart platter" },
+    { "image": "/images/products/chocolate-almond-dragees", "alt": "Chocolate almond dragées" },
+    { "image": "/images/products/gold-heart-platter", "alt": "Golden heart platter" },
+    { "image": "/images/products/jar-set", "alt": "Royal jar gift set" },
+    { "image": "/images/products/celebrations-pack-2", "alt": "Celebrations pack" },
+    { "image": "/images/products/silver-round-platter", "alt": "Silver round platter" }
+  ]
+}

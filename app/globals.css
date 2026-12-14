@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   ✏️ BRAND COLOURS & FONTS: change them here and the whole site updates.
+   ========================================================================== */
+@theme {
+  --color-navy-950: #040d20;
+  --color-navy-900: #071d40;
+  --color-navy-800: #0b2a5b;   /* primary (logo navy) */
+  --color-navy-700: #123a7a;
+  --color-gold: #d4a02a;       /* accent */
+  --color-gold-light: #f2d27a; /* highlight */
+  --color-gold-deep: #a87a12;
+  --color-ivory: #fbf7ee;
+  --color-cream: #f4ecda;
+  --color-ink: #1d2027;
+  --color-peacock: #1f7a72;
+
+  --font-display: "Cormorant Garamond", "Noto Sans Devanagari", "Noto Sans Gurmukhi", Georgia, serif;
+  --font-sans: "Inter Variable", "Noto Sans Devanagari", "Noto Sans Gurmukhi", system-ui, sans-serif;
+
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-spin-slow: spin 40s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-shimmer: shimmer 5s ease-in-out infinite;
+}
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes float { 0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); } 50% { transform: translateY(-14px) rotate(var(--r, 0deg)); } }
+@keyframes shimmer { 0%, 60% { transform: translateX(-130%) skewX(-20deg); } 100% { transform: translateX(230%) skewX(-20deg); } }
+@keyframes goldflow { to { background-position: 200% center; } }
+
+:root {
+  /* Peacock feather colours */
+  --f-outer: #f2d27a; --f-mid: #1f7a72; --f-inner: #0b2a5b; --f-core: #d4a02a; --f-barb: #d4a02a;
+}
+
+/* Hindi / Punjabi: Noto script fonts for everything (serif Latin fonts don't have these scripts) */
+html[lang="hi"] { --font-display: "Noto Sans Devanagari", serif; --font-sans: "Noto Sans Devanagari", "Inter Variable", sans-serif; }
+html[lang="pa"] { --font-display: "Noto Sans Gurmukhi", serif; --font-sans: "Noto Sans Gurmukhi", "Inter Variable", sans-serif; }
+html[lang="hi"] .font-display, html[lang="pa"] .font-display { font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; font-style: normal; }
+html[lang="hi"] em, html[lang="pa"] em { font-style: normal; }
+
+@layer base {
+  html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-ivory text-ink font-sans antialiased; overflow-x: clip; }
+  ::selection { background: var(--color-gold-light); color: var(--color-navy-900); }
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; border-radius: 6px; }
+  input, select, textarea { font-size: 16px; } /* stops iOS zoom on focus */
+}
+
+/* Fine fabric texture, like the logo background */
+.grain { position: relative; isolation: isolate; }
+.grain::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .55; mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.9'/></svg>");
+}
+
+/* Animated gold gradient text */
+.gold-text, .gold-em em {
+  background: linear-gradient(100deg, #f7e2a0 0%, #d4a02a 30%, #f2d27a 50%, #b98a1c 70%, #f7e2a0 100%);
+  background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: goldflow 7s linear infinite;
+}
+
+/* Gold button with a light sweep */
+.btn-gold {
+  position: relative; overflow: hidden; isolation: isolate;
+  background: linear-gradient(135deg, #f6dd8e 0%, #d4a02a 48%, #a87a12 100%);
+  color: var(--color-navy-950);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 10px 30px -10px rgba(212,160,42,.7);
+}
+.btn-gold::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 40%; z-index: -1;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.7), transparent);
+  animation: shimmer 5s ease-in-out infinite;
+}
+
+/* Thin gold border that glows on hover */
+.gold-ring { box-shadow: 0 0 0 1px rgba(212,160,42,.28); transition: box-shadow .4s; }
+.gold-ring:hover { box-shadow: 0 0 0 1px rgba(212,160,42,.85), 0 20px 50px -20px rgba(212,160,42,.45); }
+
+/* Hide scrollbars on horizontal scrollers */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Fallback: hide the intro loader even if JavaScript is slow */
+.intro-fallback { animation: introOut .6s ease 3.2s forwards; }
+@keyframes introOut { to { opacity: 0; visibility: hidden; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
